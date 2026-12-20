@@ -84,4 +84,16 @@ class CalculatorTest {
                 () -> calc.divide(10, 0));
         assertEquals("0-д хуваах боломжгүй", exception.getMessage());
     }
+
+    @Test
+    @DisplayName("percentOf: хувь тооцоолох")
+    void percentOfCalculatesPercentage() {
+        assertEquals(25.0, calc.percentOf(50, 200));
+    }
+
+    @Test
+    @DisplayName("percentOf: тэг хуваагч")
+    void percentOfZeroDivisorReturnsZero() {
+        assertEquals(0.0, calc.percentOf(50, 0));
+    }
 }
