@@ -1,0 +1,10 @@
+﻿PR #1 final CI evidence
+Command: gh pr checks 1 -R aruuneg/lab15-sqat
+
+build	pass	15s	https://github.com/aruuneg/lab15-sqat/actions/runs/50644540311/job/156272036630	
+
+PR: https://github.com/aruuneg/lab15-sqat/pull/1
+State: MERGED
+Merged: 2026-12-20T15:35:29Z
+Head SHA: 3cab5232b1e9fc8ac5eee0c50e9bf809a991055e
+Run: {"conclusion":"success","headSha":"3cab5232b1e9fc8ac5eee0c50e9bf809a991055e","url":"https://github.com/aruuneg/lab15-sqat/actions/runs/50644540311"}
