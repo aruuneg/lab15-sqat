@@ -1,0 +1,8 @@
+﻿PR #1 CI evidence
+Command: gh pr checks 1 -R aruuneg/lab15-sqat
+
+build	pass	13s	https://github.com/aruuneg/lab15-sqat/actions/runs/50641091653/job/156261220445	
+
+Run details:
+{"conclusion":"success","headSha":"850a26ae542810385d38daf6330ea8fbac2ede4e","url":"https://github.com/aruuneg/lab15-sqat/actions/runs/50641091653"}
+
