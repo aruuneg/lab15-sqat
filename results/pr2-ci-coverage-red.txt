@@ -1,0 +1,10 @@
+﻿Command: gh pr checks 2 -R aruuneg/lab15-sqat --watch (style-only commit)
+Refreshing checks status every 10 seconds. Press Ctrl+C to quit.
+
+build	pending	0	<CI_JOB_URL>	
+Refreshing checks status every 10 seconds. Press Ctrl+C to quit.
+
+build	pending	0	<CI_JOB_URL>	
+build	fail	11s	<CI_JOB_URL>	
+build	fail	11s	<CI_JOB_URL>	
+Exit code: 1
