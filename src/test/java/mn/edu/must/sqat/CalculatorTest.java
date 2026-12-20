@@ -53,6 +53,12 @@ class CalculatorTest {
     }
 
     @Test
+    @DisplayName("multiply: хоёр дахь тоо сөрөг")
+    void multiplyNegativeSecondOperand() {
+        assertEquals(-12, calc.multiply(3, -4));
+    }
+
+    @Test
     @DisplayName("divide: эерэг бүхэл хуваалт")
     void dividePositive() {
         assertEquals(5, calc.divide(10, 2));
@@ -62,6 +68,12 @@ class CalculatorTest {
     @DisplayName("divide: сөрөг тоог тэг рүү тайрна")
     void divideNegativeTruncatesTowardZero() {
         assertEquals(-3, calc.divide(-10, 3));
+    }
+
+    @Test
+    @DisplayName("divide: сөрөг хуваагчтай үед тэг рүү тайрна")
+    void divideNegativeDivisorTruncatesTowardZero() {
+        assertEquals(-3, calc.divide(10, -3));
     }
 
     @Test

@@ -13,7 +13,7 @@ Audit done.
 [INFO] You have 0 Checkstyle violations.
 [INFO] 
 [INFO] --- jacoco:0.8.12:prepare-agent (default) @ lab15-review-ci ---
-[INFO] argLine set to -javaagent:C:\\Users\\hitech\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.12\\org.jacoco.agent-0.8.12-runtime.jar=destfile=C:\\Users\\hitech\\.copilot\\repos\\lab15-review-ci\\target\\jacoco.exec
+[INFO] argLine set to -javaagent:<redacted-maven-agent>=destfile=<workspace>\\target\\jacoco.exec
 [INFO] 
 [INFO] --- resources:3.4.0:resources (default-resources) @ lab15-review-ci ---
 [INFO] skip non existing resourceDirectory <workspace>\src\main\resources
