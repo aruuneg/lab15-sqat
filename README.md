@@ -41,11 +41,11 @@ OS name: "windows 11", version: "10.0", arch: "amd64"
 
 1. **Checkstyle-ийн эхний улаан:** зориудын `Percent_Of`, хаалтгүй `if`, операторын зай дутуугээс 6 зөрчил. Бодит log: [`results/pr2-checkstyle-red.txt`](results/pr2-checkstyle-red.txt); PR CI: [`results/pr2-ci-checkstyle-red.txt`](results/pr2-ci-checkstyle-red.txt). Товч алдаа: `Name 'Percent_Of' must match pattern`, `'if' construct must use '{}'s`, мөн `'*'` ба `'/'` операторын өмнө/дараа зай дутуу.
 2. **Style-only засварын дараах JaCoCo улаан:** Checkstyle 0 зөрчил, 12 тест ногоон боловч `lines covered ratio is 0.70, but expected minimum is 0.80`. Бодит log: [`results/pr2-coverage-red.txt`](results/pr2-coverage-red.txt); PR CI: [`results/pr2-ci-coverage-red.txt`](results/pr2-ci-coverage-red.txt).
-3. **Эцсийн ногоон:** хоёр percent тест нэмснээр `mvn -B clean verify` 14 тесттэй амжилттай дуусаж, JaCoCo босго хангагдсан. Бодит log: [`results/pr2-verify-green.txt`](results/pr2-verify-green.txt); PR CI: [`results/pr2-final-ci.txt`](results/pr2-final-ci.txt).
+3. **Эцсийн ногоон:** хоёр percent тест нэмснээр `mvn -B clean verify` 14 тесттэй амжилттай дуусаж, JaCoCo босго хангагдсан. Бодит log: [`results/pr2-verify-green.txt`](results/pr2-verify-green.txt); PR CI: [`results/pr2-final-ci.txt`](results/pr2-final-ci.txt). Илгээхийн өмнө GitHub-оос цоо шинэ clone хийж ижил 14 тесттэй `mvn -B clean verify`-ийг давтаж амжилттай шалгасан: [`results/clean-clone-verify.txt`](results/clean-clone-verify.txt).
 
 ## Үр дүнгийн файлууд
 
-`results/`-д baseline ба feature-ийн local build, PR CI, protected-main-ийн татгалзсан push, Checkstyle/JaCoCo-ийн улаан гаралт болон эцсийн ногоон build-ийн текстэн нотолгоо бий. Одоогийн log файлуудад орчны хувийн замыг `<redacted-maven-agent>` болон `<workspace>` гэж халхалсан. Эхний PR commit-ийн өмнөх хувилбар дахь зам public Git history-д хэвээр үлдсэн; no-force-push шаардлагыг зөрчихгүйн тулд history-г rewrite хийгээгүй.
+`results/`-д baseline ба feature-ийн local build, PR CI, protected-main-ийн татгалзсан push, Checkstyle/JaCoCo-ийн улаан гаралт, эцсийн ногоон build болон clean-clone-ийн текстэн нотолгоо бий. Одоогийн log файлуудад орчны хувийн замыг `<redacted-maven-agent>` болон `<workspace>` гэж халхалсан. Эхний PR commit-ийн өмнөх хувилбар дахь зам public Git history-д хэвээр үлдсэн; no-force-push шаардлагыг зөрчихгүйн тулд history-г rewrite хийгээгүй.
 
 ## Дүгнэлт
 
